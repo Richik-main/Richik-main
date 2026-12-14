@@ -4,7 +4,8 @@
 
 <p align="center">
   <strong>I turn messy data and scattered information into systems people can use.</strong><br>
-  I’ve built tools that let people ask questions about research papers and find photos by describing them.
+  I build and evaluate LLM agents and multimodal retrieval systems.<br>
+  I’ve co-authored three peer-reviewed papers on deep learning for medical imaging.
 </p>
 
 <p align="center">
