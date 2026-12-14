@@ -4,8 +4,7 @@
 
 <p align="center">
   <strong>I turn messy data and scattered information into systems people can use.</strong><br>
-  I build and evaluate LLM agents and multimodal retrieval systems.<br>
-  I’ve co-authored three peer-reviewed papers on deep learning for medical imaging.
+  My work spans large language models, multimodal learning, and information retrieval.
 </p>
 
 <p align="center">
@@ -16,7 +15,7 @@
   <a href="https://www.linkedin.com/in/richik-ghosh-789225189/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://www.researchgate.net/profile/Richik-Ghosh-2/research">ResearchGate</a> &nbsp; · &nbsp;
   <a href="mailto:richik.ghosh@gwu.edu">Email</a> &nbsp; · &nbsp;
-  <a href="https://drive.google.com/file/d/14Qqa-NlBpIJIMyBggfE6Fj2B9EE8p7jk/view?usp=drive_link">Résumé</a>
+  <a href="https://drive.google.com/file/d/14Qqa-NlBpIJIMyBggfE6Fj2B9EE8p7jk/view?usp=sharing">Résumé</a>
 </p>
 
 ## Selected projects
@@ -43,6 +42,6 @@
 - **Financial NLP** · At George Washington University, I used transformers to track how companies changed their risk disclosures from year to year across roughly 1 TB of SEC filings.
 - **Applied AI** · At Ballard Spahr, I build and evaluate LLM agents that summarize attorneys’ experience. Previously, I used LLaMA to tag articles at AARP and deployed a demand forecasting model at KPMG.
 
-**Tools** &nbsp; `Python` `SQL` `PyTorch` `PySpark` `MLflow` `Azure` `AWS` `Docker`
+**Tools** &nbsp; `Python` `SQL` `PyTorch` `PySpark` `MLflow` `Azure` `AWS` `Docker` `Azure AI Foundry` `Microsoft Fabric` `Azure portal` `Power Apps`
 
 I’m interested in how to test whether an LLM’s answer is supported by the evidence it retrieves. If you’re working on **LLM evaluation** or **multimodal search**, [let’s talk](mailto:richik.ghosh@gwu.edu).
